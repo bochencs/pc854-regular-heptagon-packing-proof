@@ -1,4 +1,4 @@
-# PC-854: independent audit of the unrestricted regular-heptagon bound
+# PC-90003: independent audit of the unrestricted regular-heptagon bound
 
 15 December 2026. Object: Lee Marshall, Zenodo 10.5281/zenodo.24451168, v1.0.1.
 All release paths below are relative to the sole directory under `release/`.
@@ -14,6 +14,14 @@ certificates; and a maximum selected by comparing overlapping balls need not be 
 upper bound. The arguments below do not need any of those shortcuts.
 
 ## 1. Reproducibility and scope
+
+**Prior Physics Commons audits.** D. Titov (issue #96) and D. Hernandez
+(accepted solution #537, December 11, 2026) checked the global reduction,
+discard rules and coverage, with 300 independent interval evaluations and
+5,940 sampled sweep boxes. This audit extends the sampling to an exhaustive
+clean-room C++17 sweep of all 99 roots using outward-rounded intervals (§§8–9).
+It also certifies all 1,530 enabled charts with Arb (§3). The SHA-256 checks
+cover the package, the release archive and all 209 archive members.
 
 From the directory containing this report, without `-O`:
 

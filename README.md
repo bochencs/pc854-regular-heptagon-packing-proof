@@ -1,4 +1,4 @@
-# PC-854 / Issue #96 — unrestricted packing of regular heptagons
+# PC-90003 / Issue #96 — unrestricted packing of regular heptagons
 
 **Affirmative independent verification of Lee Marshall's v1.0.1 bound.**
 For a regular heptagon H, with u = cos(π/7), the unrestricted packing density is
@@ -11,8 +11,16 @@ Signed edge transfers cancel in the interior; the boundary contribution grows
 only linearly with window size. An explicit double lattice attains the bound.
 `AUDIT.md` gives the argument, including the treatment of degeneracies.
 
-The exact/Arb verifier checks the witness, all 1,530 enabled charts on enlarged
-cubes and all 1,529 gluing links. A new C++17/OpenMP interval search closed
+Earlier Physics Commons audits by D. Titov (issue #96) and D. Hernandez
+(accepted solution #537, December 11, 2026) checked the global reduction,
+discard rules and coverage. Their numerical checks included 300 independent
+interval evaluations and 5,940 sampled sweep boxes.
+
+This package extends those checks to an exhaustive sweep of **99/99 roots**
+and verifies SHA-256 hashes for the package, release archive and all 209 archive
+members. The exact/Arb verifier checks the witness, all 1,530 enabled charts on
+enlarged cubes and all 1,529 gluing links. The clean-room C++17/OpenMP sweep
+uses outward-rounded interval arithmetic and closed
 **54 main and 45 long roots, 57,746,163 nodes, 28,873,131 leaves, zero open and
 zero stuck**. The sum of per-root times was 125.713044 seconds on eight threads.
 `results_99_cpp.csv` contains every root. The proof does not rely on a replay
